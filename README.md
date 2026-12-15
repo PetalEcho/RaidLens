@@ -11,7 +11,7 @@
 
 [最新正式版和安装包](https://github.com/PetalEcho/RaidLens/releases/latest) · [按版本查看更新日志](changelog/)
 
-macOS 单窗口自动录制需要 macOS 15 或更高版本。Windows 使用系统 WebView2。当前 Mac 包使用本地临时签名，未经 Apple 公证，Windows 包未做发布签名，系统可能会显示安全提示。
+macOS 单窗口自动录制需要 macOS 15 或更高版本。Windows 使用系统 WebView2。
 
 ## 更新战迹
 
