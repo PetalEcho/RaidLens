@@ -2,9 +2,9 @@
 
 用于魔兽世界无限服的桌面复盘工具。导入战斗日志，查看队内排名和技能时间线，结合录像回看关键时刻。
 
-[![战迹 RaidLens 宣传片封面，点击下载视频](media/RaidLens-80s-Cover.jpg)](https://github.com/PetalEcho/RaidLens/raw/refs/heads/main/media/RaidLens-80s.mp4?download=1)
+https://github.com/user-attachments/assets/839ec7ff-5bcf-488e-badf-64d0b5d42af2
 
-[下载 80 秒宣传片（MP4，1080p，42.3 MB）](https://github.com/PetalEcho/RaidLens/raw/refs/heads/main/media/RaidLens-80s.mp4?download=1)
+[下载 1080p 原片（80 秒，MP4，42.3 MB）](https://github.com/PetalEcho/RaidLens/raw/refs/heads/main/media/RaidLens-80s.mp4?download=1)
 
 ## 下载与安装
 
