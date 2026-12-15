@@ -3,17 +3,17 @@
   "packages": [
     {
       "name": "RaidLens-macOS-Universal.dmg",
-      "size": 32787367,
-      "sha256": "9c5add46ad4b8ca51c530ceac28c803911166bf7de32c91b1120a761bf54f8f0",
+      "size": 32741358,
+      "sha256": "e34ae709ebf950c8d28b008ff66c2218cf6858808c51a0530847fb6507150fa7",
       "mode": "automatic",
-      "signature": "b6cb20538957e6d94856ecd582d484fc16355eac3859f2e569a3b7b2d0888f263fa1ea2eb259623bcdddbc2739f3a3ed43676e6a20fd169bf804d3a763d31b72"
+      "signature": "c9282358cd02b33888db341e7edd0a68f796137fd4efdb600b151e1ac8d324262e382d6eb61123719fda21fed3196151b77f98d7f92d5016a5d3a89887183f6d"
     },
     {
       "name": "RaidLens-Windows-x64-setup.exe",
-      "size": 15940437,
-      "sha256": "35c4776f7843a9571ea5755a833cf780aaebae70a3e9d4e4e020b11238e385cc",
+      "size": 15940199,
+      "sha256": "41e4a4bd178f3d9a82adefdb2933758de88c0840ae7f6d1a91f17eb265f05ed4",
       "mode": "manual",
-      "signature": "f3b915bfb37b171bb10bb4748f92ce18a763f303f806e29038f9fa5e27d0413145a5348774f9f94e7da67cb0d02c7ee383605a01c669dbb06189da4bd5a27e4e"
+      "signature": "9916973040b38ebf07013ba9659cf6b12bf86b2eb68296b5f5e197bf2ca42ec96c7b0a6dcde36535c8c70b74eee501d882106b3b4af11301c09e7fbc47e1d00d"
     }
   ]
 }
