@@ -1,0 +1,19 @@
+{
+  "version": "1.10.9",
+  "packages": [
+    {
+      "name": "RaidLens-macOS-Universal.dmg",
+      "size": 32329760,
+      "sha256": "d664aeb8fdf439e11332c932464a4496a28ca16ba5c2b3a9018231b1376a0135",
+      "mode": "automatic",
+      "signature": "cd6fb2c7e34f26d0061ba8821682dd853ae181131835eed2dabb32eb83f7a550ac8952c40997195252078c6e9c81420965e0bf0ca200cab8e838f533740cf143"
+    },
+    {
+      "name": "RaidLens-Windows-x64-setup.exe",
+      "size": 15977985,
+      "sha256": "072d6309c2f851846f71274ed1de1315cb653bf294c87cc6aa436ad287748ed8",
+      "mode": "manual",
+      "signature": "0fddb2e876871168f17fe99d67fb02b2883a632c4af382be344a8f4b64306ad44462d31e76560eac0249ad3dceae736f1c120e287b3c0f90b3cf195a0ca59b1c"
+    }
+  ]
+}
