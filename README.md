@@ -10,8 +10,8 @@ https://github.com/user-attachments/assets/839ec7ff-5bcf-488e-badf-64d0b5d42af2
 
 | 平台 | 最新正式版 | 安装方法 |
 | --- | --- | --- |
-| macOS · Apple 芯片或 Intel | [下载通用 DMG](https://github.com/PetalEcho/RaidLens/releases/latest/download/RaidLens-macOS-Universal.dmg) | 打开磁盘映像，将 RaidLens 拖入「应用程序」 |
-| Windows x64 | [下载安装程序](https://github.com/PetalEcho/RaidLens/releases/latest/download/RaidLens-Windows-x64-setup.exe) | 运行安装程序，按提示完成安装 |
+| macOS · Apple 芯片或 Intel | [最新发布页](https://github.com/PetalEcho/RaidLens/releases/latest) 选择 `macOS-Universal.dmg` 结尾的文件 | 打开磁盘映像，将 RaidLens 拖入「应用程序」 |
+| Windows x64 | [最新发布页](https://github.com/PetalEcho/RaidLens/releases/latest) 选择 `Windows-x64-setup.exe` 结尾的文件 | 运行安装程序，按提示完成安装 |
 
 [最新正式版和安装包](https://github.com/PetalEcho/RaidLens/releases/latest) · [按版本查看更新日志](changelog/)
 
